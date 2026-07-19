@@ -1,0 +1,5 @@
+macros:
+  - name: cents_to_dollars
+    description: "Convert amount in cents to dollars with possibility for rounding"
+  - name: grant_select
+    description: "Generate a SQL GRANT statement to give SELECT permissions on set of tables/views for specified schema to a specified role for a specified database."
