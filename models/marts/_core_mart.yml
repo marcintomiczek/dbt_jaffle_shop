@@ -1,0 +1,34 @@
+models:
+  - name: fct_orders
+    config:
+      contract:
+        enforced: true
+    latest_version: 1
+    columns:
+      - name: order_id
+        data_type: int
+        constraints:
+          - type: not_null
+          - type: unique
+      - name: customer_id
+        data_type: int
+        constraints:
+          - type: not_null
+      - name: order_date
+        data_type: date
+        constraints:
+          - type: not_null
+      - name: amount
+        data_type: double
+        constraints:
+          - type: not_null
+    versions:
+      - v: 1
+        config:
+          alias: fct_orders
+      # - v: 2
+      #   columns:
+      #     - name: amount
+      #       data_type: decimal(18, 3)
+      #     - include: all
+          
